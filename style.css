@@ -1,0 +1,121 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.nav{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    padding-bottom: 150px;
+}
+
+.nav img{
+    width: 80px;
+}
+
+.nav-center{
+    display: flex;
+    gap: 30px;
+}
+
+.nav-center a{
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.nav-right button{
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid green;
+    font-size: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+.container1{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.body{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.body1 h1, h3, p{
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.body-button{
+    padding: 20px;
+}
+
+.body1 h3{
+    color: green;
+    font-weight: 500;
+}
+
+.body1 h1{
+    width: 95%;
+    font-size: 70px;
+}
+
+.members{
+    color: green;
+}
+
+.body1 p{
+    width: 75%;
+    line-height: 1.6;
+    
+}
+
+.members-buton{
+    width: 20%;
+    padding: 15px;
+    border-radius: 10px;
+    color: green;
+    background-color: white;
+    border: 2px solid green;
+    font-size: 17px;
+}
+
+.members-buton:hover{
+    border: 1px solid green;
+    background-color: rgb(214, 214, 214);
+}
+
+.new-buton{
+    width: 20%;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    background-color: green;
+    border: 2px solid green;
+    font-size: 17px;
+}
+
+.new-buton:hover{
+    border: 1px solid green;
+    background-color: rgb(1, 167, 1);
+}
+
+.body-button{
+    display: flex;
+    gap: 30px;
+}
